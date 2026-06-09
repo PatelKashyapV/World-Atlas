@@ -1,0 +1,63 @@
+.country-card {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.country-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  border-color: #444c56;
+}
+
+.card-flag {
+  height: 160px;
+  width: 100%;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.card-flag img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+.card-stats {
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+.card-stats p {
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+  color: #c9d1d9;
+}
+
+.card-stats strong {
+  color: #8b949e;
+  font-weight: 500;
+}
+
+.read-more-btn {
+  width: 100%;
+  justify-content: center;
+  margin-top: auto;
+}
